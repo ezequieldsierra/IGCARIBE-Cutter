@@ -26,9 +26,9 @@
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <pubDate>Sat, 22 Mar 2026 12:00:00 -0400</pubDate>
             <enclosure
-                url="https://github.com/ezequieldsierra/IGCARIBE-Send-to-Cutter/releases/download/v1.0/IGCARIBE.Send.to.Cutter.Helper.zip"
-                sparkle:edSignature="Zbk+KggysOISclwCaoDWXgMti0Dagb2mpBL+HXnoB6yx7KEqyxteBgseC13ePsfU6+rWe87swEXniUMWX1exAA=="
-                length="1656662"
+                url="https://github.com/ezequieldsierra/IGCARIBE-Send-to-Cutter/releases/download/v1.0/IGCARIBE.Send.to.Cutter.Helper.v1.0.zip"
+                sparkle:edSignature="E9k1zWTuamv3T7FD1jta3zhGmpFcydwFGhWFB4IbhkXebcwSTAP/F0B78vho1c6490dYQvi2hE042FG4ilZ/Cw=="
+                length="1669104"
                 type="application/octet-stream" />
         </item>
     </channel>
