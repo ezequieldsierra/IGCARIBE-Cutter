@@ -9,14 +9,14 @@
         <language>es</language>
 
         <item>
-            <title>IGCARIBE Send to Cutter Helper 1.0.3</title>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <title>IGCARIBE Send to Cutter Helper 1.0.4</title>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
             <pubDate>Sun, 23 Mar 2026 12:00:00 -0400</pubDate>
             <enclosure
-                url="https://github.com/ezequieldsierra/IGCARIBE-Send-to-Cutter/releases/download/v1.0.3/IGCARIBE.Send.to.Cutter.Helper.v1.0.3.zip"
-                sparkle:edSignature="UtNVBkMrzfsN+b0IEV5WNfT8W6J+ox79Rfx7SJ0ijagysX90tFOljRPUJB+G961GzW3lXgc4kBtqXsn/mF1JBA=="
-                length="1721762"
+                url="https://github.com/ezequieldsierra/IGCARIBE-Send-to-Cutter/releases/download/v1.0.4/IGCARIBE.Send.to.Cutter.Helper.v1.0.4.zip"
+                sparkle:edSignature="YtbvLgy2jL7+6kYFqYB6DfsahkDdCBTiEBpnOMz60dHOhxalkthYl1x/IL7OXQ6wgm1Vpg+JkPPtPxfhnaSVDg=="
+                length="1727448"
                 type="application/octet-stream" />
         </item>
     </channel>
