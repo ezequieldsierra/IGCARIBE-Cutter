@@ -3,20 +3,20 @@
      xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
      xmlns:dc="http://purl.org/dc/elements/1.1/">
     <channel>
-        <title>IGCARIBE Send to Cutter Helper Updates</title>
+        <title>IGCARIBE-Cutter Updates</title>
         <link>https://github.com/ezequieldsierra/IGCARIBE-Send-to-Cutter</link>
-        <description>Actualizaciones para IGCARIBE Send to Cutter Helper</description>
+        <description>Actualizaciones para IGCARIBE-Cutter</description>
         <language>es</language>
 
         <item>
-            <title>IGCARIBE Send to Cutter Helper 1.0.8</title>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
-            <pubDate>Sun, 23 Mar 2026 12:00:00 -0400</pubDate>
+            <title>IGCARIBE-Cutter 1.0.9</title>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+            <pubDate>Sat, 28 Mar 2026 12:00:00 -0400</pubDate>
             <enclosure
-                url="https://github.com/ezequieldsierra/IGCARIBE-Send-to-Cutter/releases/download/v1.0.8/IGCARIBE.Send.to.Cutter.Helper.v1.0.8.zip"
-                sparkle:edSignature="q5R098RS4BW9IXrKIbrudmHlNGVJ8hzEjRR/89X/VOoA1lNc+SfCzTtkUOQDfgSYio8GouIuhWz+OtJ0uxIqBA=="
-                length="1741696"
+                url="https://github.com/ezequieldsierra/IGCARIBE-Send-to-Cutter/releases/download/v1.0.9/IGCARIBE.Send.to.Cutter.Helper.v1.0.9.zip"
+                sparkle:edSignature="t2rS5r1zrUB/+bJb7QBpolX6+chBvkQQheh2c01E3KetQKoZu0yhQ/ka9bx/v986wFmDIX/O8tenhwnhO/dEDw=="
+                length="1691592"
                 type="application/octet-stream" />
         </item>
     </channel>

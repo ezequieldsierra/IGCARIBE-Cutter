@@ -1,7 +1,7 @@
 {
   "images" : [
     {
-      "filename" : "IGCARIBRE 1.png",
+      "filename" : "IGCARIBECutter1024.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -13,7 +13,7 @@
           "value" : "dark"
         }
       ],
-      "filename" : "IGCARIBRE.png",
+      "filename" : "IGCARIBECutter1024 1.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -25,67 +25,67 @@
           "value" : "tinted"
         }
       ],
-      "filename" : "IGCARIBRE 2.png",
+      "filename" : "IGCARIBECutter1024 2.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
     },
     {
-      "filename" : "IGCARIBRE 12.png",
+      "filename" : "IGCARIBECutter16.png",
       "idiom" : "mac",
       "scale" : "1x",
       "size" : "16x16"
     },
     {
-      "filename" : "IGCARIBRE 11.png",
+      "filename" : "IGCARIBECutter32 1.png",
       "idiom" : "mac",
       "scale" : "2x",
       "size" : "16x16"
     },
     {
-      "filename" : "IGCARIBRE 10.png",
+      "filename" : "IGCARIBECutter32.png",
       "idiom" : "mac",
       "scale" : "1x",
       "size" : "32x32"
     },
     {
-      "filename" : "IGCARIBRE 9.png",
+      "filename" : "IGCARIBECutter64.png",
       "idiom" : "mac",
       "scale" : "2x",
       "size" : "32x32"
     },
     {
-      "filename" : "IGCARIBRE 8.png",
+      "filename" : "IGCARIBECutter128.png",
       "idiom" : "mac",
       "scale" : "1x",
       "size" : "128x128"
     },
     {
-      "filename" : "IGCARIBRE 7.png",
+      "filename" : "IGCARIBECutter256 1.png",
       "idiom" : "mac",
       "scale" : "2x",
       "size" : "128x128"
     },
     {
-      "filename" : "IGCARIBRE 6.png",
+      "filename" : "IGCARIBECutter256.png",
       "idiom" : "mac",
       "scale" : "1x",
       "size" : "256x256"
     },
     {
-      "filename" : "IGCARIBRE 5.png",
+      "filename" : "IGCARIBECutter512.png",
       "idiom" : "mac",
       "scale" : "2x",
       "size" : "256x256"
     },
     {
-      "filename" : "IGCARIBRE 4.png",
+      "filename" : "IGCARIBECutter512 1.png",
       "idiom" : "mac",
       "scale" : "1x",
       "size" : "512x512"
     },
     {
-      "filename" : "IGCARIBRE 3.png",
+      "filename" : "IGCARIBECutter1024 3.png",
       "idiom" : "mac",
       "scale" : "2x",
       "size" : "512x512"
