@@ -1,7 +1,7 @@
 import Foundation
 import Sparkle
 
-final class UpdateManager: ObservableObject {
+final class UpdateManager {
     static let shared = UpdateManager()
 
     let updaterController: SPUStandardUpdaterController
@@ -12,11 +12,7 @@ final class UpdateManager: ObservableObject {
     }
 
     private func configureUpdater() {
-        guard let updater = updaterController.updater else { return }
-
-        if let url = URL(string: "https://ezequieldsierra.github.io/IGCARIBE-Send-to-Cutter/appcast.xml") {
-            updater.feedURL = url
-        }
+        let updater = updaterController.updater
 
         updater.automaticallyChecksForUpdates = true
         updater.updateCheckInterval = 1800

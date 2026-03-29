@@ -7,27 +7,43 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		AD9051312F788D8E008BCE88 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AD9051282F788D8E008BCE88 /* Assets.xcassets */; };
+		AD9051322F788D8E008BCE88 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD9051292F788D8E008BCE88 /* ContentView.swift */; };
+		AD9051332F788D8E008BCE88 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD9051272F788D8E008BCE88 /* AppDelegate.swift */; };
+		AD9051342F788D8E008BCE88 /* IGCARIBECutterSenderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD90512B2F788D8E008BCE88 /* IGCARIBECutterSenderApp.swift */; };
+		AD9051352F788D8E008BCE88 /* PreviewCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD90512E2F788D8E008BCE88 /* PreviewCanvasView.swift */; };
+		AD9051362F788D8E008BCE88 /* PDFPathExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD90512D2F788D8E008BCE88 /* PDFPathExtractor.swift */; };
+		AD9051372F788D8E008BCE88 /* SVGImportManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD90512F2F788D8E008BCE88 /* SVGImportManager.swift */; };
+		AD9051382F788D8E008BCE88 /* JobBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD90512C2F788D8E008BCE88 /* JobBuilder.swift */; };
+		AD9051392F788D8E008BCE88 /* CutterManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD90512A2F788D8E008BCE88 /* CutterManager.swift */; };
 		ADE4C6ED2F716A8B000A0FFB /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADE4C6EC2F716A8B000A0FFB /* AboutView.swift */; };
+		ADE4C6F02F716F20000A0FFB /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = ADE4C6EF2F716F20000A0FFB /* Sparkle */; };
+		ADE4C6F22F716F39000A0FFB /* UpdateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADE4C6F12F716F39000A0FFB /* UpdateManager.swift */; };
+		ADE4C6F62F71843F000A0FFB /* appcast.xml in Resources */ = {isa = PBXBuildFile; fileRef = ADE4C6F52F71843F000A0FFB /* appcast.xml */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		AD3FDA652F706DE40032BD59 /* IGCARIBE Send to Cutter Helper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "IGCARIBE Send to Cutter Helper.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD3FDA652F706DE40032BD59 /* IGCARIBE-Cutter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "IGCARIBE-Cutter.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD9051272F788D8E008BCE88 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AD9051282F788D8E008BCE88 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AD9051292F788D8E008BCE88 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AD90512A2F788D8E008BCE88 /* CutterManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CutterManager.swift; sourceTree = "<group>"; };
+		AD90512B2F788D8E008BCE88 /* IGCARIBECutterSenderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IGCARIBECutterSenderApp.swift; sourceTree = "<group>"; };
+		AD90512C2F788D8E008BCE88 /* JobBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobBuilder.swift; sourceTree = "<group>"; };
+		AD90512D2F788D8E008BCE88 /* PDFPathExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFPathExtractor.swift; sourceTree = "<group>"; };
+		AD90512E2F788D8E008BCE88 /* PreviewCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewCanvasView.swift; sourceTree = "<group>"; };
+		AD90512F2F788D8E008BCE88 /* SVGImportManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SVGImportManager.swift; sourceTree = "<group>"; };
 		ADE4C6EC2F716A8B000A0FFB /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		ADE4C6F12F716F39000A0FFB /* UpdateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateManager.swift; sourceTree = "<group>"; };
+		ADE4C6F52F71843F000A0FFB /* appcast.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = appcast.xml; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		AD3FDA672F706DE40032BD59 /* IGCARIBE Send to Cutter Helper */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "IGCARIBE Send to Cutter Helper";
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		AD3FDA622F706DE40032BD59 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				ADE4C6F02F716F20000A0FFB /* Sparkle in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -37,26 +53,44 @@
 		AD3FDA5C2F706DE40032BD59 = {
 			isa = PBXGroup;
 			children = (
-				AD3FDA672F706DE40032BD59 /* IGCARIBE Send to Cutter Helper */,
+				AD9051302F788D8E008BCE88 /* IGCARIBE-Cutter */,
 				AD3FDA662F706DE40032BD59 /* Products */,
 				ADE4C6EC2F716A8B000A0FFB /* AboutView.swift */,
+				ADE4C6F12F716F39000A0FFB /* UpdateManager.swift */,
+				ADE4C6F52F71843F000A0FFB /* appcast.xml */,
 			);
 			sourceTree = "<group>";
 		};
 		AD3FDA662F706DE40032BD59 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				AD3FDA652F706DE40032BD59 /* IGCARIBE Send to Cutter Helper.app */,
+				AD3FDA652F706DE40032BD59 /* IGCARIBE-Cutter.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		AD9051302F788D8E008BCE88 /* IGCARIBE-Cutter */ = {
+			isa = PBXGroup;
+			children = (
+				AD9051272F788D8E008BCE88 /* AppDelegate.swift */,
+				AD9051282F788D8E008BCE88 /* Assets.xcassets */,
+				AD9051292F788D8E008BCE88 /* ContentView.swift */,
+				AD90512A2F788D8E008BCE88 /* CutterManager.swift */,
+				AD90512B2F788D8E008BCE88 /* IGCARIBECutterSenderApp.swift */,
+				AD90512C2F788D8E008BCE88 /* JobBuilder.swift */,
+				AD90512D2F788D8E008BCE88 /* PDFPathExtractor.swift */,
+				AD90512E2F788D8E008BCE88 /* PreviewCanvasView.swift */,
+				AD90512F2F788D8E008BCE88 /* SVGImportManager.swift */,
+			);
+			path = "IGCARIBE-Cutter";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		AD3FDA642F706DE40032BD59 /* IGCARIBE Send to Cutter Helper */ = {
+		AD3FDA642F706DE40032BD59 /* IGCARIBE-Cutter */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AD3FDA702F706DE50032BD59 /* Build configuration list for PBXNativeTarget "IGCARIBE Send to Cutter Helper" */;
+			buildConfigurationList = AD3FDA702F706DE50032BD59 /* Build configuration list for PBXNativeTarget "IGCARIBE-Cutter" */;
 			buildPhases = (
 				AD3FDA612F706DE40032BD59 /* Sources */,
 				AD3FDA622F706DE40032BD59 /* Frameworks */,
@@ -66,14 +100,12 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				AD3FDA672F706DE40032BD59 /* IGCARIBE Send to Cutter Helper */,
-			);
-			name = "IGCARIBE Send to Cutter Helper";
+			name = "IGCARIBE-Cutter";
 			packageProductDependencies = (
+				ADE4C6EF2F716F20000A0FFB /* Sparkle */,
 			);
 			productName = "IGCARIBE Send to Cutter Helper";
-			productReference = AD3FDA652F706DE40032BD59 /* IGCARIBE Send to Cutter Helper.app */;
+			productReference = AD3FDA652F706DE40032BD59 /* IGCARIBE-Cutter.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -84,14 +116,14 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2630;
-				LastUpgradeCheck = 2630;
+				LastUpgradeCheck = 2640;
 				TargetAttributes = {
 					AD3FDA642F706DE40032BD59 = {
 						CreatedOnToolsVersion = 26.3;
 					};
 				};
 			};
-			buildConfigurationList = AD3FDA602F706DE40032BD59 /* Build configuration list for PBXProject "IGCARIBE Send to Cutter Helper" */;
+			buildConfigurationList = AD3FDA602F706DE40032BD59 /* Build configuration list for PBXProject "IGCARIBE-Cutter" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -100,12 +132,15 @@
 			);
 			mainGroup = AD3FDA5C2F706DE40032BD59;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				ADE4C6EE2F716F20000A0FFB /* XCRemoteSwiftPackageReference "Sparkle" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = AD3FDA662F706DE40032BD59 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				AD3FDA642F706DE40032BD59 /* IGCARIBE Send to Cutter Helper */,
+				AD3FDA642F706DE40032BD59 /* IGCARIBE-Cutter */,
 			);
 		};
 /* End PBXProject section */
@@ -115,6 +150,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AD9051312F788D8E008BCE88 /* Assets.xcassets in Resources */,
+				ADE4C6F62F71843F000A0FFB /* appcast.xml in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -126,6 +163,15 @@
 			buildActionMask = 2147483647;
 			files = (
 				ADE4C6ED2F716A8B000A0FFB /* AboutView.swift in Sources */,
+				ADE4C6F22F716F39000A0FFB /* UpdateManager.swift in Sources */,
+				AD9051322F788D8E008BCE88 /* ContentView.swift in Sources */,
+				AD9051332F788D8E008BCE88 /* AppDelegate.swift in Sources */,
+				AD9051342F788D8E008BCE88 /* IGCARIBECutterSenderApp.swift in Sources */,
+				AD9051352F788D8E008BCE88 /* PreviewCanvasView.swift in Sources */,
+				AD9051362F788D8E008BCE88 /* PDFPathExtractor.swift in Sources */,
+				AD9051372F788D8E008BCE88 /* SVGImportManager.swift in Sources */,
+				AD9051382F788D8E008BCE88 /* JobBuilder.swift in Sources */,
+				AD9051392F788D8E008BCE88 /* CutterManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -166,7 +212,9 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = GY32BAG4G6;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -188,6 +236,7 @@
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -227,7 +276,9 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = GY32BAG4G6;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -242,6 +293,7 @@
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 			};
 			name = Release;
@@ -252,11 +304,23 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				AUTOMATION_APPLE_EVENTS = NO;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "IGCARIBE-Cutter-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "IGCARIBE Cutter";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -273,8 +337,16 @@
 				MACOSX_DEPLOYMENT_TARGET = 26.2;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.igcaribe.IGCARIBE-Send-to-Cutter-Helper";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.igcaribe.cutter;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = com.igcaribe.cutter;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
@@ -294,11 +366,23 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				AUTOMATION_APPLE_EVENTS = NO;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "IGCARIBE-Cutter-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "IGCARIBE Cutter";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -315,8 +399,16 @@
 				MACOSX_DEPLOYMENT_TARGET = 26.2;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.igcaribe.IGCARIBE-Send-to-Cutter-Helper";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.igcaribe.cutter;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = com.igcaribe.cutter;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
@@ -333,7 +425,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		AD3FDA602F706DE40032BD59 /* Build configuration list for PBXProject "IGCARIBE Send to Cutter Helper" */ = {
+		AD3FDA602F706DE40032BD59 /* Build configuration list for PBXProject "IGCARIBE-Cutter" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AD3FDA6E2F706DE50032BD59 /* Debug */,
@@ -342,7 +434,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AD3FDA702F706DE50032BD59 /* Build configuration list for PBXNativeTarget "IGCARIBE Send to Cutter Helper" */ = {
+		AD3FDA702F706DE50032BD59 /* Build configuration list for PBXNativeTarget "IGCARIBE-Cutter" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AD3FDA712F706DE50032BD59 /* Debug */,
@@ -352,6 +444,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		ADE4C6EE2F716F20000A0FFB /* XCRemoteSwiftPackageReference "Sparkle" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sparkle-project/Sparkle";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		ADE4C6EF2F716F20000A0FFB /* Sparkle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ADE4C6EE2F716F20000A0FFB /* XCRemoteSwiftPackageReference "Sparkle" */;
+			productName = Sparkle;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = AD3FDA5D2F706DE40032BD59 /* Project object */;
 }
