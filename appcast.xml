@@ -4,7 +4,7 @@
      xmlns:dc="http://purl.org/dc/elements/1.1/">
     <channel>
         <title>IGCARIBE-Cutter Updates</title>
-        <link>https://github.com/ezequieldsierra/IGCARIBE-Send-to-Cutter</link>
+        <link>https://github.com/ezequieldsierra/IGCARIBE-Cutter</link>
         <description>Actualizaciones para IGCARIBE-Cutter</description>
         <language>es</language>
 
@@ -14,8 +14,8 @@
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <enclosure
                 url="https://github.com/ezequieldsierra/IGCARIBE-Cutter/releases/download/v1.0/IGCARIBE-Cutter_v1.0.zip"
-                sparkle:edSignature="skmU4MS5tyfH5NkXfhWO4FlIi7M4UleJgqnP8Wq8P4pwMTLJ+qZYhsMq76OWJgYpyGteBWrscwHgdJWqzXvbBA=="
-                length="1691570"
+                sparkle:edSignature="tQqpI3hrcagEh2Sf+3fhWwBKLgyOD3xUpzQsSZh/lfpTrFS1900i94obY0vk42HVE4RpniixIOaOONiUuL7bCA=="
+                length="1691527"
                 type="application/octet-stream" />
         </item>
     </channel>
